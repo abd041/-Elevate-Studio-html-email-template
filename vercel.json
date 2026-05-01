@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/elevate-studio-agency-newsletter.html"
+    }
+  ]
+}
